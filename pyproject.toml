@@ -1,0 +1,30 @@
+[project]
+name = "ml-hw9"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Devaraj Swaminathan",email = "devaraj.swaminathan@teledyne.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (==2.3.3)",
+    "onnxruntime (==1.23.2)",
+    "pillow (==11.3.0)",
+    "coloredlogs (==15.0.1)",
+    "flatbuffers (==25.12.19)",
+    "humanfriendly (==10.0)",
+    "packaging (==26.3)",
+    "protobuf (==7.36.1)",
+    "sympy (==1.14.0)",
+    "mpmath (==1.3.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.4.0,<8.0.0)"
+]
